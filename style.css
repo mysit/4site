@@ -1,0 +1,35 @@
+p,h1,h2,li,a{
+    font-family: 'Lobster', cursive;
+}
+body {
+    background-image: url(https://avatars.mds.yandex.net/i?id=bc7ecf8bd67d437fa6d02ad74c6c7de61be8d29d-3855076-images-thumbs&n=13);
+    background-repeat: repeat;
+    background-size: contain;
+    
+}
+
+.table-custom {
+    background-color: #7b5858;
+}
+
+.chet{
+    background-color: #7b5858;
+
+}
+
+.table-custom .chet {
+    background: #1d32a7;
+}
+
+/* Мобильные стили */
+@media (max-width: 767.98px) {
+    .mobile-order-1 {
+        order: 1;
+    }
+    .mobile-order-2 {
+        order: 2;
+    }
+    .mobile-order-3 {
+        order: 3;
+    }
+}
